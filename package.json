@@ -1,0 +1,8 @@
+{
+  "name": "ecomm",
+  "private": true,
+  "scripts": {
+    "start": "cd server && node server.js",
+    "dev": "cd server && node --watch server.js"
+  }
+}
