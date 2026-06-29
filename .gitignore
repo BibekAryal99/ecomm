@@ -1,0 +1,11 @@
+# Environment variables
+.env
+server/.env
+
+# Node modules
+node_modules/
+server/node_modules/
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,519 @@
+/* ==========================================================================
+   Utility Classes
+   ========================================================================== */
+
+/* ------------------------------------------------------------------ */
+/*  Text Alignment
+/* ------------------------------------------------------------------ */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+.text-justify { text-align: justify; }
+
+/* ------------------------------------------------------------------ */
+/*  Text Size
+/* ------------------------------------------------------------------ */
+.text-xs { font-size: var(--text-caption); }
+.text-sm { font-size: var(--text-body-sm); }
+.text-base { font-size: var(--text-body-md); }
+.text-lg { font-size: var(--text-body-lg); }
+.text-xl { font-size: var(--text-heading-sm); }
+.text-2xl { font-size: var(--text-heading-md); }
+.text-3xl { font-size: var(--text-heading-lg); }
+.text-4xl { font-size: var(--text-heading-xl); }
+
+/* ------------------------------------------------------------------ */
+/*  Font Weight
+/* ------------------------------------------------------------------ */
+.fw-light { font-weight: var(--font-weight-light); }
+.fw-normal { font-weight: var(--font-weight-normal); }
+.fw-medium { font-weight: var(--font-weight-medium); }
+.fw-semibold { font-weight: var(--font-weight-semibold); }
+.fw-bold { font-weight: var(--font-weight-bold); }
+.fw-extrabold { font-weight: var(--font-weight-extrabold); }
+
+/* ------------------------------------------------------------------ */
+/*  Font Style
+/* ------------------------------------------------------------------ */
+.font-italic { font-style: italic; }
+.font-normal { font-style: normal; }
+
+/* ------------------------------------------------------------------ */
+/*  Text Transform
+/* ------------------------------------------------------------------ */
+.uppercase { text-transform: uppercase; }
+.lowercase { text-transform: lowercase; }
+.capitalize { text-transform: capitalize; }
+
+/* ------------------------------------------------------------------ */
+/*  Display
+/* ------------------------------------------------------------------ */
+.d-none { display: none; }
+.d-inline { display: inline; }
+.d-inline-block { display: inline-block; }
+.d-block { display: block; }
+.d-flex { display: flex; }
+.d-inline-flex { display: inline-flex; }
+.d-grid { display: grid; }
+.d-inline-grid { display: inline-grid; }
+.d-table { display: table; }
+.d-table-cell { display: table-cell; }
+
+/* ------------------------------------------------------------------ */
+/*  Gap
+/* ------------------------------------------------------------------ */
+.gap-4 { gap: var(--space-4); }
+.gap-8 { gap: var(--space-8); }
+.gap-12 { gap: var(--space-12); }
+.gap-16 { gap: var(--space-16); }
+.gap-24 { gap: var(--space-24); }
+.gap-32 { gap: var(--space-32); }
+.gap-48 { gap: var(--space-48); }
+
+/* ------------------------------------------------------------------ */
+/*  Margin
+/* ------------------------------------------------------------------ */
+.m-0 { margin: 0; }
+.m-4 { margin: var(--space-4); }
+.m-8 { margin: var(--space-8); }
+.m-12 { margin: var(--space-12); }
+.m-16 { margin: var(--space-16); }
+.m-24 { margin: var(--space-24); }
+.m-32 { margin: var(--space-32); }
+.m-48 { margin: var(--space-48); }
+.m-64 { margin: var(--space-64); }
+.m-auto { margin: auto; }
+
+.mt-0 { margin-top: 0; }
+.mt-4 { margin-top: var(--space-4); }
+.mt-8 { margin-top: var(--space-8); }
+.mt-12 { margin-top: var(--space-12); }
+.mt-16 { margin-top: var(--space-16); }
+.mt-24 { margin-top: var(--space-24); }
+.mt-32 { margin-top: var(--space-32); }
+.mt-48 { margin-top: var(--space-48); }
+.mt-64 { margin-top: var(--space-64); }
+.mt-96 { margin-top: var(--space-96); }
+.mt-auto { margin-top: auto; }
+
+.mr-0 { margin-right: 0; }
+.mr-4 { margin-right: var(--space-4); }
+.mr-8 { margin-right: var(--space-8); }
+.mr-12 { margin-right: var(--space-12); }
+.mr-16 { margin-right: var(--space-16); }
+.mr-24 { margin-right: var(--space-24); }
+.mr-32 { margin-right: var(--space-32); }
+.mr-48 { margin-right: var(--space-48); }
+.mr-auto { margin-right: auto; }
+
+.mb-0 { margin-bottom: 0; }
+.mb-4 { margin-bottom: var(--space-4); }
+.mb-8 { margin-bottom: var(--space-8); }
+.mb-12 { margin-bottom: var(--space-12); }
+.mb-16 { margin-bottom: var(--space-16); }
+.mb-24 { margin-bottom: var(--space-24); }
+.mb-32 { margin-bottom: var(--space-32); }
+.mb-48 { margin-bottom: var(--space-48); }
+.mb-64 { margin-bottom: var(--space-64); }
+.mb-96 { margin-bottom: var(--space-96); }
+.mb-auto { margin-bottom: auto; }
+
+.ml-0 { margin-left: 0; }
+.ml-4 { margin-left: var(--space-4); }
+.ml-8 { margin-left: var(--space-8); }
+.ml-12 { margin-left: var(--space-12); }
+.ml-16 { margin-left: var(--space-16); }
+.ml-24 { margin-left: var(--space-24); }
+.ml-32 { margin-left: var(--space-32); }
+.ml-48 { margin-left: var(--space-48); }
+.ml-auto { margin-left: auto; }
+
+.mx-0 { margin-left: 0; margin-right: 0; }
+.mx-4 { margin-left: var(--space-4); margin-right: var(--space-4); }
+.mx-8 { margin-left: var(--space-8); margin-right: var(--space-8); }
+.mx-12 { margin-left: var(--space-12); margin-right: var(--space-12); }
+.mx-16 { margin-left: var(--space-16); margin-right: var(--space-16); }
+.mx-24 { margin-left: var(--space-24); margin-right: var(--space-24); }
+.mx-32 { margin-left: var(--space-32); margin-right: var(--space-32); }
+.mx-auto { margin-left: auto; margin-right: auto; }
+
+.my-0 { margin-top: 0; margin-bottom: 0; }
+.my-4 { margin-top: var(--space-4); margin-bottom: var(--space-4); }
+.my-8 { margin-top: var(--space-8); margin-bottom: var(--space-8); }
+.my-12 { margin-top: var(--space-12); margin-bottom: var(--space-12); }
+.my-16 { margin-top: var(--space-16); margin-bottom: var(--space-16); }
+.my-24 { margin-top: var(--space-24); margin-bottom: var(--space-24); }
+.my-32 { margin-top: var(--space-32); margin-bottom: var(--space-32); }
+.my-48 { margin-top: var(--space-48); margin-bottom: var(--space-48); }
+
+/* ------------------------------------------------------------------ */
+/*  Padding
+/* ------------------------------------------------------------------ */
+.p-0 { padding: 0; }
+.p-4 { padding: var(--space-4); }
+.p-8 { padding: var(--space-8); }
+.p-12 { padding: var(--space-12); }
+.p-16 { padding: var(--space-16); }
+.p-24 { padding: var(--space-24); }
+.p-32 { padding: var(--space-32); }
+.p-48 { padding: var(--space-48); }
+.p-64 { padding: var(--space-64); }
+
+.pt-0 { padding-top: 0; }
+.pt-4 { padding-top: var(--space-4); }
+.pt-8 { padding-top: var(--space-8); }
+.pt-12 { padding-top: var(--space-12); }
+.pt-16 { padding-top: var(--space-16); }
+.pt-24 { padding-top: var(--space-24); }
+.pt-32 { padding-top: var(--space-32); }
+.pt-48 { padding-top: var(--space-48); }
+.pt-64 { padding-top: var(--space-64); }
+
+.pr-0 { padding-right: 0; }
+.pr-4 { padding-right: var(--space-4); }
+.pr-8 { padding-right: var(--space-8); }
+.pr-12 { padding-right: var(--space-12); }
+.pr-16 { padding-right: var(--space-16); }
+.pr-24 { padding-right: var(--space-24); }
+.pr-32 { padding-right: var(--space-32); }
+.pr-48 { padding-right: var(--space-48); }
+
+.pb-0 { padding-bottom: 0; }
+.pb-4 { padding-bottom: var(--space-4); }
+.pb-8 { padding-bottom: var(--space-8); }
+.pb-12 { padding-bottom: var(--space-12); }
+.pb-16 { padding-bottom: var(--space-16); }
+.pb-24 { padding-bottom: var(--space-24); }
+.pb-32 { padding-bottom: var(--space-32); }
+.pb-48 { padding-bottom: var(--space-48); }
+.pb-64 { padding-bottom: var(--space-64); }
+
+.pl-0 { padding-left: 0; }
+.pl-4 { padding-left: var(--space-4); }
+.pl-8 { padding-left: var(--space-8); }
+.pl-12 { padding-left: var(--space-12); }
+.pl-16 { padding-left: var(--space-16); }
+.pl-24 { padding-left: var(--space-24); }
+.pl-32 { padding-left: var(--space-32); }
+.pl-48 { padding-left: var(--space-48); }
+
+.px-0 { padding-left: 0; padding-right: 0; }
+.px-4 { padding-left: var(--space-4); padding-right: var(--space-4); }
+.px-8 { padding-left: var(--space-8); padding-right: var(--space-8); }
+.px-12 { padding-left: var(--space-12); padding-right: var(--space-12); }
+.px-16 { padding-left: var(--space-16); padding-right: var(--space-16); }
+.px-24 { padding-left: var(--space-24); padding-right: var(--space-24); }
+.px-32 { padding-left: var(--space-32); padding-right: var(--space-32); }
+.px-48 { padding-left: var(--space-48); padding-right: var(--space-48); }
+
+.py-0 { padding-top: 0; padding-bottom: 0; }
+.py-4 { padding-top: var(--space-4); padding-bottom: var(--space-4); }
+.py-8 { padding-top: var(--space-8); padding-bottom: var(--space-8); }
+.py-12 { padding-top: var(--space-12); padding-bottom: var(--space-12); }
+.py-16 { padding-top: var(--space-16); padding-bottom: var(--space-16); }
+.py-24 { padding-top: var(--space-24); padding-bottom: var(--space-24); }
+.py-32 { padding-top: var(--space-32); padding-bottom: var(--space-32); }
+.py-48 { padding-top: var(--space-48); padding-bottom: var(--space-48); }
+.py-64 { padding-top: var(--space-64); padding-bottom: var(--space-64); }
+
+/* ------------------------------------------------------------------ */
+/*  Width / Height
+/* ------------------------------------------------------------------ */
+.w-25 { width: 25%; }
+.w-50 { width: 50%; }
+.w-75 { width: 75%; }
+.w-100 { width: 100%; }
+.w-auto { width: auto; }
+.w-fit { width: fit-content; }
+.w-min { width: min-content; }
+.w-max { width: max-content; }
+
+.h-25 { height: 25%; }
+.h-50 { height: 50%; }
+.h-75 { height: 75%; }
+.h-100 { height: 100%; }
+.h-auto { height: auto; }
+.h-screen { height: 100vh; }
+.h-full { height: 100%; }
+
+.vw-100 { width: 100vw; }
+.vh-100 { height: 100vh; }
+
+.min-vh-100 { min-height: 100vh; }
+
+.max-w-sm { max-width: var(--container-sm); }
+.max-w-md { max-width: var(--container-md); }
+.max-w-lg { max-width: var(--container-lg); }
+.max-w-xl { max-width: var(--container-xl); }
+.max-w-2xl { max-width: var(--container-2xl); }
+.max-w-full { max-width: 100%; }
+
+/* ------------------------------------------------------------------ */
+/*  Positioning
+/* ------------------------------------------------------------------ */
+.position-static { position: static; }
+.position-relative { position: relative; }
+.position-absolute { position: absolute; }
+.position-fixed { position: fixed; }
+.position-sticky { position: sticky; }
+
+.top-0 { top: 0; }
+.right-0 { right: 0; }
+.bottom-0 { bottom: 0; }
+.left-0 { left: 0; }
+
+/* ------------------------------------------------------------------ */
+/*  Overflow
+/* ------------------------------------------------------------------ */
+.overflow-hidden { overflow: hidden; }
+.overflow-auto { overflow: auto; }
+.overflow-scroll { overflow: scroll; }
+.overflow-visible { overflow: visible; }
+.overflow-x-auto { overflow-x: auto; }
+.overflow-y-auto { overflow-y: auto; }
+.overflow-x-hidden { overflow-x: hidden; }
+.overflow-y-hidden { overflow-y: hidden; }
+
+/* ------------------------------------------------------------------ */
+/*  Screen Reader Only / Visually Hidden
+/* ------------------------------------------------------------------ */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Text Truncation
+/* ------------------------------------------------------------------ */
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.text-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Border Radius
+/* ------------------------------------------------------------------ */
+.rounded-sm { border-radius: var(--radius-sm); }
+.rounded { border-radius: var(--radius-md); }
+.rounded-lg { border-radius: var(--radius-lg); }
+.rounded-xl { border-radius: var(--radius-xl); }
+.rounded-full { border-radius: var(--radius-full); }
+.rounded-none { border-radius: 0; }
+.rounded-top { border-radius: var(--radius-md) var(--radius-md) 0 0; }
+.rounded-bottom { border-radius: 0 0 var(--radius-md) var(--radius-md); }
+
+/* ------------------------------------------------------------------ */
+/*  Shadows
+/* ------------------------------------------------------------------ */
+.shadow-1 { box-shadow: var(--shadow-1); }
+.shadow-2 { box-shadow: var(--shadow-2); }
+.shadow-3 { box-shadow: var(--shadow-3); }
+.shadow-4 { box-shadow: var(--shadow-4); }
+.shadow-none { box-shadow: none; }
+
+/* ------------------------------------------------------------------ */
+/*  Background Colors
+/* ------------------------------------------------------------------ */
+.bg-transparent { background-color: transparent; }
+.bg-white { background-color: #ffffff; }
+.bg-black { background-color: #000000; }
+.bg-dark { background-color: var(--color-dark-bg); }
+.bg-primary { background-color: var(--color-primary); }
+.bg-primary-light { background-color: var(--color-primary-light); }
+.bg-secondary { background-color: var(--color-bg-secondary); }
+.bg-accent { background-color: var(--color-accent); }
+.bg-accent-light { background-color: var(--color-accent-light); }
+.bg-light { background-color: var(--color-bg-secondary); }
+.bg-success { background-color: var(--color-success); }
+.bg-success-light { background-color: var(--color-success-light); }
+.bg-warning { background-color: var(--color-warning); }
+.bg-warning-light { background-color: var(--color-warning-light); }
+.bg-error { background-color: var(--color-error); }
+.bg-error-light { background-color: var(--color-error-light); }
+.bg-info { background-color: var(--color-info); }
+.bg-info-light { background-color: var(--color-info-light); }
+
+/* ------------------------------------------------------------------ */
+/*  Text Colors
+/* ------------------------------------------------------------------ */
+.color-primary { color: var(--color-primary); }
+.color-secondary { color: var(--color-secondary); }
+.color-accent { color: var(--color-accent); }
+.color-white { color: #ffffff; }
+.color-black { color: #000000; }
+.color-text { color: var(--color-text); }
+.color-text-secondary { color: var(--color-text-secondary); }
+.color-text-tertiary { color: var(--color-text-tertiary); }
+.color-success { color: var(--color-success); }
+.color-warning { color: var(--color-warning); }
+.color-error { color: var(--color-error); }
+.color-info { color: var(--color-info); }
+
+/* ------------------------------------------------------------------ */
+/*  Border
+/* ------------------------------------------------------------------ */
+.border { border: 1px solid var(--color-border); }
+.border-top { border-top: 1px solid var(--color-border); }
+.border-right { border-right: 1px solid var(--color-border); }
+.border-bottom { border-bottom: 1px solid var(--color-border); }
+.border-left { border-left: 1px solid var(--color-border); }
+.border-0 { border: none; }
+.border-primary { border-color: var(--color-primary); }
+.border-error { border-color: var(--color-error); }
+.border-success { border-color: var(--color-success); }
+
+/* ------------------------------------------------------------------ */
+/*  Cursor
+/* ------------------------------------------------------------------ */
+.cursor-pointer { cursor: pointer; }
+.cursor-default { cursor: default; }
+.cursor-not-allowed { cursor: not-allowed; }
+.cursor-grab { cursor: grab; }
+.pointer-events-none { pointer-events: none; }
+.pointer-events-auto { pointer-events: auto; }
+
+/* ------------------------------------------------------------------ */
+/*  Opacity
+/* ------------------------------------------------------------------ */
+.opacity-0 { opacity: 0; }
+.opacity-25 { opacity: 0.25; }
+.opacity-50 { opacity: 0.5; }
+.opacity-75 { opacity: 0.75; }
+.opacity-100 { opacity: 1; }
+
+/* ------------------------------------------------------------------ */
+/*  Float / Clear
+/* ------------------------------------------------------------------ */
+.float-left { float: left; }
+.float-right { float: right; }
+.clearfix::after {
+  content: '';
+  display: table;
+  clear: both;
+}
+
+/* ------------------------------------------------------------------ */
+/*  White Space
+/* ------------------------------------------------------------------ */
+.whitespace-nowrap { white-space: nowrap; }
+.whitespace-normal { white-space: normal; }
+.whitespace-pre { white-space: pre; }
+
+/* ------------------------------------------------------------------ */
+/*  Object Fit
+/* ------------------------------------------------------------------ */
+.object-cover { object-fit: cover; }
+.object-contain { object-fit: contain; }
+.object-fill { object-fit: fill; }
+
+/* ------------------------------------------------------------------ */
+/*  User Select
+/* ------------------------------------------------------------------ */
+.select-none { user-select: none; }
+.select-text { user-select: text; }
+.select-all { user-select: all; }
+
+/* ------------------------------------------------------------------ */
+/*  Visibility
+/* ------------------------------------------------------------------ */
+.visible { visibility: visible; }
+.invisible { visibility: hidden; }
+
+/* ------------------------------------------------------------------ */
+/*  Flex Helpers (comprehensive)
+/* ------------------------------------------------------------------ */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-around {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.flex-evenly {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.flex-column-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Z-Index
+/* ------------------------------------------------------------------ */
+.z-0 { z-index: 0; }
+.z-10 { z-index: 10; }
+.z-20 { z-index: 20; }
+.z-30 { z-index: 30; }
+.z-40 { z-index: 40; }
+.z-50 { z-index: 50; }
+.z-auto { z-index: auto; }
+
+/* ------------------------------------------------------------------ */
+/*  List Style
+/* ------------------------------------------------------------------ */
+.list-none { list-style: none; }
+.list-disc { list-style: disc; padding-left: 1.5em; }
+.list-decimal { list-style: decimal; padding-left: 1.5em; }
+
+/* ------------------------------------------------------------------ */
+/*  Print
+/* ------------------------------------------------------------------ */
+@media print {
+  .d-print-none { display: none !important; }
+  .d-print-block { display: block !important; }
+}

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — ElectroStore</title>
+  <meta name="description" content="Complete your purchase securely.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect rx='8' width='32' height='32' fill='%235B5FC7'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-weight='bold'>E</text></svg>">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <style>
+    #checkoutLoading, #checkoutSuccess, #checkoutCancel, #checkoutEmpty {
+      display: none;
+    }
+    #checkoutLoading.active, #checkoutSuccess.active, #checkoutCancel.active, #checkoutEmpty.active {
+      display: flex;
+    }
+  </style>
+</head>
+<body data-page="checkout">
+  <div class="page-wrapper">
+    <header class="header" role="banner">
+      <div class="container header-inner">
+        <a href="index.html" class="header-logo"><img src="images/logo.svg" alt="ElectroStore"></a>
+        <nav class="header-nav" role="navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="cart.html">Cart</a>
+          <a href="wishlist.html">Wishlist</a>
+          <a href="#" data-open-login>Account</a>
+        </nav>
+        <div class="header-icons">
+          <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">
+            <span class="sun"><span class="material-icons">light_mode</span></span><span class="moon"><span class="material-icons">dark_mode</span></span>
+          </button>
+          <a href="cart.html" class="icon-btn" aria-label="Cart"><span class="material-icons">shopping_cart</span><span class="icon-badge cart-badge">0</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="cart.html">Cart</a>
+          <span class="sep">/</span>
+          <span class="current">Checkout</span>
+        </div>
+        <div class="section-header" style="text-align:left;margin-bottom:24px">
+          <h1 class="section-title">Checkout</h1>
+        </div>
+      </div>
+
+      <div class="container checkout-layout">
+        <div class="checkout-main" id="checkoutMain">
+
+          <div class="empty-state" id="checkoutLoading">
+            <div class="empty-state-icon"><span class="material-icons" style="font-size:3rem">hourglass_top</span></div>
+            <h3>Redirecting to Stripe...</h3>
+            <p>You'll be taken to Stripe's secure checkout page to complete your payment.</p>
+          </div>
+
+          <div class="empty-state" id="checkoutSuccess">
+            <div class="empty-state-icon"><span class="material-icons" style="font-size:3rem">check_circle</span></div>
+            <h3>Order Confirmed!</h3>
+            <p>Thank you for your purchase. Your order has been placed successfully.</p>
+            <p style="color:var(--text-tertiary);margin-bottom:24px">A confirmation email will be sent to your inbox.</p>
+            <a href="products.html" class="btn btn-primary">Continue Shopping</a>
+          </div>
+
+          <div class="empty-state" id="checkoutCancel">
+            <div class="empty-state-icon"><span class="material-icons" style="font-size:3rem">cancel</span></div>
+            <h3>Payment Cancelled</h3>
+            <p>Your payment was not completed. Your items are still in your cart.</p>
+            <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center">
+              <button class="btn btn-primary" id="retryBtn">Try Again</button>
+              <a href="cart.html" class="btn btn-secondary">Back to Cart</a>
+            </div>
+          </div>
+
+          <div class="empty-state" id="checkoutEmpty">
+            <div class="empty-state-icon"><span class="material-icons" style="font-size:3rem">shopping_cart</span></div>
+            <h3>Your cart is empty</h3>
+            <p>Add some items to your cart before checking out.</p>
+            <a href="products.html" class="btn btn-primary">Browse Products</a>
+          </div>
+
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-newsletter">
+            <a href="index.html" class="header-logo" style="margin-bottom:8px"><img src="images/logo.svg" alt="ElectroStore"></a>
+            <p>Your destination for premium electronics.</p>
+          </div>
+          <div class="footer-col"><h4>Shop</h4><a href="products.html">All Products</a></div>
+          <div class="footer-col"><h4>Support</h4><a href="#">Help Center</a><a href="#">Shipping</a></div>
+          <div class="footer-col"><h4>Company</h4><a href="#">About</a><a href="#">Careers</a></div>
+          <div class="footer-col"><h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 ElectroStore. All rights reserved.</p></div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module">
+    function show(id) {
+      document.querySelectorAll('#checkoutLoading, #checkoutSuccess, #checkoutCancel, #checkoutEmpty')
+        .forEach(el => el.classList.remove('active'));
+      const target = document.getElementById(id);
+      if (target) target.classList.add('active');
+    }
+
+    async function redirectToStripe() {
+      show('checkoutLoading');
+      const cart = JSON.parse(localStorage.getItem('es_cart') || '[]');
+      if (!cart.length) { show('checkoutEmpty'); return; }
+
+      try {
+        const res = await fetch('/create-checkout-session', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            items: cart.map(i => ({ title: i.title, price: i.price, quantity: i.quantity, image: i.image }))
+          }),
+        });
+
+        if (!res.ok) {
+          const err = await res.json().catch(() => ({}));
+          throw new Error(err.error || `Server error (${res.status})`);
+        }
+
+        const data = await res.json();
+        if (!data.url) throw new Error('No checkout URL returned');
+
+        localStorage.setItem('es_pending_order', JSON.stringify({
+          items: cart,
+          date: new Date().toISOString(),
+          subtotal: cart.reduce((s, i) => s + i.price * i.quantity, 0),
+        }));
+
+        window.location.href = data.url;
+      } catch (err) {
+        console.error('Checkout error:', err);
+        show('checkoutCancel');
+        const cancelMsg = document.querySelector('#checkoutCancel p');
+        if (cancelMsg) cancelMsg.textContent =
+          'Error: ' + err.message + '. Please try again.';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('retryBtn')?.addEventListener('click', () => redirectToStripe());
+
+      const params = new URLSearchParams(window.location.search);
+
+      if (params.get('success') === 'true') {
+        show('checkoutSuccess');
+        const pending = JSON.parse(localStorage.getItem('es_pending_order') || 'null');
+        if (pending) {
+          localStorage.setItem('es_last_order', JSON.stringify(pending));
+          localStorage.removeItem('es_pending_order');
+        }
+        localStorage.removeItem('es_cart');
+        const badge = document.querySelector('.cart-badge');
+        if (badge) { badge.textContent = '0'; badge.style.display = 'none'; }
+        return;
+      }
+
+      if (params.get('canceled') === 'true') {
+        show('checkoutCancel');
+        return;
+      }
+
+      redirectToStripe();
+    });
+  </script>
+</body>
+</html>

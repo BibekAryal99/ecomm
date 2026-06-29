@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" fill="none">
+  <rect x="0" y="0" width="36" height="36" rx="8" fill="#5B5FC7"/>
+  <path d="M20 8L10 22h6l-2 10 10-14h-6l2-10z" fill="white"/>
+  <text x="44" y="27" font-family="Segoe UI, sans-serif" font-size="20" font-weight="800" fill="currentColor">ElectroStore</text>
+</svg>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — ElectroStore</title>
+  <meta name="description" content="Browse our full catalog of premium electronics.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect rx='8' width='32' height='32' fill='%235B5FC7'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-weight='bold'>E</text></svg>">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body data-page="catalog">
+  <div class="page-wrapper">
+    <header class="header" role="banner">
+      <div class="container header-inner">
+        <a href="index.html" class="header-logo"><img src="images/hero.png" alt="ElectroStore"></a>
+        <nav class="header-nav" role="navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html" class="active">Products</a>
+          <a href="cart.html">Cart</a>
+          <a href="wishlist.html">Wishlist</a>
+          <a href="#" data-open-login>Account</a>
+        </nav>
+        <div class="header-icons">
+          <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">
+            <span class="sun"><span class="material-icons">light_mode</span></span><span class="moon"><span class="material-icons">dark_mode</span></span>
+          </button>
+          <button class="icon-btn" data-search-toggle aria-label="Search"><span class="material-icons">search</span></button>
+          <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><span class="material-icons">favorite_border</span></a>
+          <a href="cart.html" class="icon-btn" aria-label="Cart"><span class="material-icons">shopping_cart</span><span class="icon-badge cart-badge">0</span></a>
+          <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <span class="current">Products</span>
+        </div>
+        <div class="section-header" style="text-align:left;margin-bottom:16px">
+          <h1 class="section-title">Electronics Catalog</h1>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="catalog-toolbar-left">
+            <span class="catalog-count" id="catalogCount"></span>
+            <input type="text" id="catalogSearch" placeholder="Search products..." style="width:220px;padding:8px 14px" aria-label="Search products">
+          </div>
+          <div class="catalog-toolbar-right">
+            <div class="view-toggle">
+              <button class="view-btn active" id="gridView" aria-label="Grid view"><span class="material-icons">grid_view</span></button>
+              <button class="view-btn" id="listView" aria-label="List view"><span class="material-icons">view_list</span></button>
+            </div>
+            <select class="sort-select" id="sortSelect" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="container catalog-layout">
+        <aside class="filter-sidebar" role="complementary" aria-label="Filters">
+          <div class="filter-group">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+              <span class="filter-group-title">Filters</span>
+              <span class="filter-clear" id="clearFilters">Clear all</span>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-title">Category</div>
+            <div class="filter-checkbox-group" id="categoryFilter"></div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-title">Brand</div>
+            <div class="filter-checkbox-group" id="brandFilter"></div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-title">Price Range</div>
+            <div class="price-inputs">
+              <input type="number" id="priceMin" placeholder="Min" min="0" aria-label="Minimum price">
+              <span>—</span>
+              <input type="number" id="priceMax" placeholder="Max" min="0" aria-label="Maximum price">
+            </div>
+            <input type="range" class="price-range" id="priceRange" min="0" max="1000" value="1000" step="10">
+            <div style="display:flex;justify-content:space-between;font-size:0.75rem;color:var(--text-tertiary)"><span>$0</span><span>$1000</span></div>
+          </div>
+
+          <div class="filter-group">
+            <div class="filter-group-title">Minimum Rating</div>
+            <select id="ratingFilter" style="padding:8px 12px">
+              <option value="0">Any Rating</option>
+              <option value="4">4 ★ & above</option>
+              <option value="3">3 ★ & above</option>
+              <option value="2">2 ★ & above</option>
+            </select>
+          </div>
+        </aside>
+
+        <div>
+          <div class="product-grid" id="catalogGrid"></div>
+          <div style="text-align:center;margin-top:32px">
+            <button class="btn btn-secondary" id="loadMore">Load More</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-newsletter">
+            <a href="index.html" class="header-logo" style="margin-bottom:8px"><img src="images/hero.png" alt="ElectroStore"></a>
+            <p>Your destination for premium electronics. Quality guaranteed, satisfaction assured.</p>
+          </div>
+          <div class="footer-col"><h4>Shop</h4><a href="products.html">All Products</a><a href="products.html?sort=rating">Top Rated</a><a href="products.html">Best Sellers</a></div>
+          <div class="footer-col"><h4>Support</h4><a href="#">Help Center</a><a href="#">Shipping Info</a><a href="#">Returns</a></div>
+          <div class="footer-col"><h4>Company</h4><a href="#">About Us</a><a href="#">Careers</a><a href="#">Press</a></div>
+          <div class="footer-col"><h4>Legal</h4><a href="#">Privacy Policy</a><a href="#">Terms of Service</a><a href="#">Cookie Policy</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 ElectroStore. All rights reserved.</p></div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-panel">
+      <div class="search-input-wrap">
+        <span style="font-size:1.2rem;margin-right:12px"><span class="material-icons">search</span></span>
+        <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off">
+        <button style="font-size:1.2rem;padding:4px 8px" onclick="document.getElementById('searchOverlay').classList.remove('open')"><span class="material-icons">close</span></button>
+      </div>
+      <div class="search-history" id="searchHistory"></div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

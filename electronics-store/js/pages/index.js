@@ -1,0 +1,9 @@
+export { HomePage } from './HomePage.js';
+export { ProductsPage } from './ProductsPage.js';
+export { ProductDetailPage } from './ProductDetailPage.js';
+export { CartPage } from './CartPage.js';
+export { CheckoutPage } from './CheckoutPage.js';
+export { WishlistPage } from './WishlistPage.js';
+export { AccountPage } from './AccountPage.js';
+export { ComparePage } from './ComparePage.js';
+export { NotFoundPage } from './NotFoundPage.js';

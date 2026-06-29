@@ -1,0 +1,234 @@
+/* ==========================================================================
+   Design Tokens / CSS Custom Properties
+   Electronics E-Commerce Platform
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------ */
+  /*  Typography Scale
+  /* ------------------------------------------------------------------ */
+  --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+  --font-family-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+
+  --text-display-xl: 4.5rem;
+  --text-display-lg: 3.75rem;
+  --text-heading-xl: 3rem;
+  --text-heading-lg: 2.25rem;
+  --text-heading-md: 1.875rem;
+  --text-heading-sm: 1.5rem;
+  --text-body-lg: 1.125rem;
+  --text-body-md: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-caption: 0.75rem;
+
+  --line-height-display: 1.1;
+  --line-height-heading: 1.25;
+  --line-height-body: 1.6;
+  --line-height-caption: 1.4;
+
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0em;
+  --letter-spacing-wide: 0.025em;
+  --letter-spacing-wider: 0.05em;
+
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* ------------------------------------------------------------------ */
+  /*  Spacing System
+  /* ------------------------------------------------------------------ */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+
+  /* ------------------------------------------------------------------ */
+  /*  Border Radius
+  /* ------------------------------------------------------------------ */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* ------------------------------------------------------------------ */
+  /*  Shadow / Elevation System
+  /* ------------------------------------------------------------------ */
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-2: 0 4px 6px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.06);
+  --shadow-3: 0 10px 15px rgba(0, 0, 0, 0.08), 0 4px 6px rgba(0, 0, 0, 0.05);
+  --shadow-4: 0 20px 40px rgba(0, 0, 0, 0.12), 0 8px 12px rgba(0, 0, 0, 0.06);
+
+  --shadow-focus: 0 0 0 3px rgba(0, 102, 204, 0.25);
+  --shadow-focus-error: 0 0 0 3px rgba(239, 68, 68, 0.25);
+
+  /* ------------------------------------------------------------------ */
+  /*  Color System – Light Theme
+  /* ------------------------------------------------------------------ */
+  --color-primary: #0066CC;
+  --color-primary-hover: #0052a3;
+  --color-primary-active: #003d7a;
+  --color-primary-light: #e6f0ff;
+  --color-primary-dark: #003d7a;
+
+  --color-secondary: #6c757d;
+  --color-secondary-hover: #5a6268;
+  --color-secondary-light: #f8f9fa;
+
+  --color-accent: #FF6B35;
+  --color-accent-hover: #e55a2b;
+  --color-accent-light: #fff0e6;
+
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f8f9fa;
+  --color-bg-tertiary: #f0f2f5;
+  --color-surface: #ffffff;
+  --color-surface-hover: #f8f9fa;
+  --color-surface-active: #e9ecef;
+
+  --color-text: #1a1a2e;
+  --color-text-secondary: #6c757d;
+  --color-text-tertiary: #9ca3af;
+  --color-text-inverse: #ffffff;
+  --color-text-link: #0066CC;
+  --color-text-link-hover: #0052a3;
+
+  --color-border: #e2e8f0;
+  --color-border-light: #f0f2f5;
+  --color-border-dark: #cbd5e1;
+  --color-border-focus: #0066CC;
+
+  --color-overlay: rgba(0, 0, 0, 0.5);
+  --color-overlay-light: rgba(0, 0, 0, 0.3);
+
+  /* ------------------------------------------------------------------ */
+  /*  Color System – Dark Theme
+  /* ------------------------------------------------------------------ */
+  --color-dark-bg: #0a0a0f;
+  --color-dark-bg-secondary: #121218;
+  --color-dark-bg-tertiary: #1a1a24;
+  --color-dark-surface: #1a1a24;
+  --color-dark-surface-hover: #22222e;
+  --color-dark-text: #e8e8ed;
+  --color-dark-text-secondary: #9ca3af;
+  --color-dark-text-tertiary: #6b7280;
+  --color-dark-border: #2d2d3a;
+  --color-dark-border-light: #22222e;
+
+  /* ------------------------------------------------------------------ */
+  /*  Semantic Colors
+  /* ------------------------------------------------------------------ */
+  --color-success: #10B981;
+  --color-success-hover: #059669;
+  --color-success-light: #d1fae5;
+  --color-success-dark: #047857;
+
+  --color-warning: #F59E0B;
+  --color-warning-hover: #d97706;
+  --color-warning-light: #fef3c7;
+  --color-warning-dark: #b45309;
+
+  --color-error: #EF4444;
+  --color-error-hover: #dc2626;
+  --color-error-light: #fee2e2;
+  --color-error-dark: #b91c1c;
+
+  --color-info: #3B82F6;
+  --color-info-hover: #2563eb;
+  --color-info-light: #dbeafe;
+  --color-info-dark: #1d4ed8;
+
+  /* ------------------------------------------------------------------ */
+  /*  Gradients
+  /* ------------------------------------------------------------------ */
+  --gradient-primary: linear-gradient(135deg, #0066CC, #004999);
+  --gradient-accent: linear-gradient(135deg, #FF6B35, #e55a2b);
+  --gradient-hero: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #0a0a0f 100%);
+  --gradient-success: linear-gradient(135deg, #10B981, #059669);
+  --gradient-warning: linear-gradient(135deg, #F59E0B, #d97706);
+  --gradient-error: linear-gradient(135deg, #EF4444, #dc2626);
+
+  /* ------------------------------------------------------------------ */
+  /*  Transitions
+  /* ------------------------------------------------------------------ */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+  --transition-slow: 400ms ease;
+  --transition-spring: 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ------------------------------------------------------------------ */
+  /*  Z-Index Scale
+  /* ------------------------------------------------------------------ */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal-backdrop: 400;
+  --z-modal: 500;
+  --z-toast: 600;
+  --z-tooltip: 700;
+
+  /* ------------------------------------------------------------------ */
+  /*  Container Max-Widths
+  /* ------------------------------------------------------------------ */
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1280px;
+  --container-2xl: 1440px;
+  --container-full: 100%;
+
+  /* ------------------------------------------------------------------ */
+  /*  Breakpoints
+  /* ------------------------------------------------------------------ */
+  --breakpoint-xs: 0px;
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+  --breakpoint-2xl: 1920px;
+
+  /* ------------------------------------------------------------------ */
+  /*  Header
+  /* ------------------------------------------------------------------ */
+  --header-height: 72px;
+  --header-scrolled-height: 56px;
+  --header-bg: rgba(255, 255, 255, 0.95);
+  --header-border: rgba(226, 232, 240, 0.8);
+
+  /* ------------------------------------------------------------------ */
+  /*  Skeleton
+  /* ------------------------------------------------------------------ */
+  --skeleton-base: #e2e8f0;
+  --skeleton-shine: #f0f2f5;
+
+  /* ------------------------------------------------------------------ */
+  /*  Misc
+  /* ------------------------------------------------------------------ */
+  --product-card-border-radius: var(--radius-lg);
+  --input-height: 44px;
+  --input-height-lg: 52px;
+  --input-height-sm: 36px;
+  --button-height: 44px;
+  --button-height-lg: 52px;
+  --button-height-sm: 36px;
+  --icon-size-sm: 16px;
+  --icon-size-md: 20px;
+  --icon-size-lg: 24px;
+  --icon-size-xl: 32px;
+
+  /* ------------------------------------------------------------------ */
+  /*  Star Rating
+  /* ------------------------------------------------------------------ */
+  --star-size: 18px;
+  --star-color: #f59e0b;
+  --star-color-empty: #e2e8f0;
+}

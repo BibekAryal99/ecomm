@@ -1,0 +1,581 @@
+/* ==========================================================================
+   Layout System
+   ========================================================================== */
+
+/* ------------------------------------------------------------------ */
+/*  CSS Grid Utility Classes
+/* ------------------------------------------------------------------ */
+.grid {
+  display: grid;
+  gap: var(--space-24);
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-cols-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-cols-5 {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+.grid-cols-6 {
+  grid-template-columns: repeat(6, 1fr);
+}
+
+.grid-cols-auto {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.grid-cols-auto-sm {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.grid-cols-auto-lg {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.grid-span-2 {
+  grid-column: span 2;
+}
+
+.grid-span-3 {
+  grid-column: span 3;
+}
+
+.grid-span-4 {
+  grid-column: span 4;
+}
+
+.grid-span-full {
+  grid-column: 1 / -1;
+}
+
+.grid-gap-0 {
+  gap: 0;
+}
+
+.grid-gap-4 {
+  gap: var(--space-4);
+}
+
+.grid-gap-8 {
+  gap: var(--space-8);
+}
+
+.grid-gap-12 {
+  gap: var(--space-12);
+}
+
+.grid-gap-16 {
+  gap: var(--space-16);
+}
+
+.grid-gap-24 {
+  gap: var(--space-24);
+}
+
+.grid-gap-32 {
+  gap: var(--space-32);
+}
+
+.grid-gap-48 {
+  gap: var(--space-48);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Flex Utility Classes
+/* ------------------------------------------------------------------ */
+.flex {
+  display: flex;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.flex-row-reverse {
+  flex-direction: row-reverse;
+}
+
+.flex-column-reverse {
+  flex-direction: column-reverse;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.flex-nowrap {
+  flex-wrap: nowrap;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.flex-auto {
+  flex: 1 1 auto;
+}
+
+.flex-none {
+  flex: none;
+}
+
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+
+.flex-shrink-1 {
+  flex-shrink: 1;
+}
+
+.flex-grow-0 {
+  flex-grow: 0;
+}
+
+.flex-grow-1 {
+  flex-grow: 1;
+}
+
+.justify-start {
+  justify-content: flex-start;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-around {
+  justify-content: space-around;
+}
+
+.justify-evenly {
+  justify-content: space-evenly;
+}
+
+.align-start {
+  align-items: flex-start;
+}
+
+.align-end {
+  align-items: flex-end;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.align-baseline {
+  align-items: baseline;
+}
+
+.align-stretch {
+  align-items: stretch;
+}
+
+.align-self-start {
+  align-self: flex-start;
+}
+
+.align-self-end {
+  align-self: flex-end;
+}
+
+.align-self-center {
+  align-self: center;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gap-4 {
+  gap: var(--space-4);
+}
+
+.gap-8 {
+  gap: var(--space-8);
+}
+
+.gap-12 {
+  gap: var(--space-12);
+}
+
+.gap-16 {
+  gap: var(--space-16);
+}
+
+.gap-24 {
+  gap: var(--space-24);
+}
+
+.gap-32 {
+  gap: var(--space-32);
+}
+
+.gap-48 {
+  gap: var(--space-48);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Container (aliased from base.css for convenience)
+/* ------------------------------------------------------------------ */
+.container {
+  width: 100%;
+  max-width: var(--container-xl);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-24);
+  padding-right: var(--space-24);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Two-Column Layout
+/* ------------------------------------------------------------------ */
+.layout-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-32);
+}
+
+.layout-2col-sidebar {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--space-32);
+}
+
+.layout-2col-sidebar-right {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: var(--space-32);
+}
+
+.layout-2col-wide-sidebar {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: var(--space-32);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Three-Column Layout
+/* ------------------------------------------------------------------ */
+.layout-3col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-24);
+}
+
+.layout-3col-wide-center {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: var(--space-24);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Sidebar Layouts
+/* ------------------------------------------------------------------ */
+.layout-sidebar {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--space-32);
+  align-items: start;
+}
+
+.sidebar {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-24));
+}
+
+.sidebar-right {
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-24));
+}
+
+/* ------------------------------------------------------------------ */
+/*  Card Grid Layouts
+/* ------------------------------------------------------------------ */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--space-24);
+}
+
+.card-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-24);
+}
+
+.card-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-24);
+}
+
+.card-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-24);
+}
+
+.card-grid-5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-16);
+}
+
+.card-grid-compact {
+  gap: var(--space-16);
+}
+
+.card-grid-wide {
+  gap: var(--space-32);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Page Wrapper
+/* ------------------------------------------------------------------ */
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.page-wrapper > main {
+  flex: 1;
+}
+
+.page-content {
+  padding-top: var(--space-32);
+  padding-bottom: var(--space-64);
+}
+
+.page-header {
+  background-color: var(--color-bg-secondary);
+  padding: var(--space-32) 0;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--space-32);
+}
+
+.page-header-title {
+  font-size: var(--text-heading-md);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+  margin-bottom: var(--space-4);
+}
+
+.page-header-breadcrumb {
+  font-size: var(--text-body-sm);
+  color: var(--color-text-secondary);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Section Spacing
+/* ------------------------------------------------------------------ */
+.section {
+  padding-top: var(--space-64);
+  padding-bottom: var(--space-64);
+}
+
+.section-sm {
+  padding-top: var(--space-32);
+  padding-bottom: var(--space-32);
+}
+
+.section-lg {
+  padding-top: var(--space-96);
+  padding-bottom: var(--space-96);
+}
+
+.section-bg {
+  background-color: var(--color-bg-secondary);
+}
+
+.section-border {
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Content Layout Helpers
+/* ------------------------------------------------------------------ */
+.content-center {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.content-narrow {
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.content-wide {
+  max-width: var(--container-2xl);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.stack > * + * {
+  margin-top: var(--space-16);
+}
+
+.stack-sm > * + * {
+  margin-top: var(--space-8);
+}
+
+.stack-lg > * + * {
+  margin-top: var(--space-32);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Row / Column
+/* ------------------------------------------------------------------ */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: calc(var(--space-16) * -1);
+  margin-right: calc(var(--space-16) * -1);
+}
+
+.col {
+  flex: 1 0 0%;
+  padding-left: var(--space-16);
+  padding-right: var(--space-16);
+}
+
+.col-auto {
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.col-3 {
+  flex: 0 0 25%;
+  max-width: 25%;
+}
+
+.col-4 {
+  flex: 0 0 33.33333%;
+  max-width: 33.33333%;
+}
+
+.col-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+}
+
+.col-8 {
+  flex: 0 0 66.66667%;
+  max-width: 66.66667%;
+}
+
+.col-9 {
+  flex: 0 0 75%;
+  max-width: 75%;
+}
+
+.col-12 {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Aspect Ratio Boxes
+/* ------------------------------------------------------------------ */
+.aspect-square {
+  aspect-ratio: 1 / 1;
+}
+
+.aspect-video {
+  aspect-ratio: 16 / 9;
+}
+
+.aspect-portrait {
+  aspect-ratio: 3 / 4;
+}
+
+.aspect-landscape {
+  aspect-ratio: 4 / 3;
+}
+
+.aspect-product {
+  aspect-ratio: 1 / 1;
+}
+
+.aspect-banner {
+  aspect-ratio: 21 / 9;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Divider
+/* ------------------------------------------------------------------ */
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-border);
+  margin: var(--space-24) 0;
+}
+
+.divider-light {
+  background-color: var(--color-border-light);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Spacer
+/* ------------------------------------------------------------------ */
+.spacer-4 {
+  height: var(--space-4);
+}
+
+.spacer-8 {
+  height: var(--space-8);
+}
+
+.spacer-16 {
+  height: var(--space-16);
+}
+
+.spacer-24 {
+  height: var(--space-24);
+}
+
+.spacer-32 {
+  height: var(--space-32);
+}
+
+.spacer-48 {
+  height: var(--space-48);
+}
+
+.spacer-64 {
+  height: var(--space-64);
+}

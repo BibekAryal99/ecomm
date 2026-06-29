@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details — ElectroStore</title>
+  <meta name="description" content="View product details and specifications.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect rx='8' width='32' height='32' fill='%235B5FC7'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-weight='bold'>E</text></svg>">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/dark-mode.css">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body data-page="product">
+  <div class="page-wrapper">
+    <header class="header" role="banner">
+      <div class="container header-inner">
+        <a href="index.html" class="header-logo"><img src="images/hero.png" alt="ElectroStore"></a>
+        <nav class="header-nav" role="navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="cart.html">Cart</a>
+          <a href="wishlist.html">Wishlist</a>
+          <a href="#" data-open-login>Account</a>
+        </nav>
+        <div class="header-icons">
+          <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">
+            <span class="sun"><span class="material-icons">light_mode</span></span><span class="moon"><span class="material-icons">dark_mode</span></span>
+          </button>
+          <button class="icon-btn" data-search-toggle aria-label="Search"><span class="material-icons">search</span></button>
+          <a href="wishlist.html" class="icon-btn" aria-label="Wishlist"><span class="material-icons">favorite_border</span></a>
+          <a href="cart.html" class="icon-btn" aria-label="Cart"><span class="material-icons">shopping_cart</span><span class="icon-badge cart-badge">0</span></a>
+          <button class="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="products.html">Products</a>
+          <span class="sep">/</span>
+          <span class="current">Product Details</span>
+        </div>
+      </div>
+
+      <div class="page-loader" id="pageLoader">
+        <div class="spinner"></div>
+      </div>
+
+      <div class="container" id="productDetail" style="display:none"></div>
+
+      <section class="section" style="background:var(--bg-glass)">
+        <div class="container">
+          <div class="section-header fade-in">
+            <span class="section-tag">Related</span>
+            <h2 class="section-title">Related Products</h2>
+          </div>
+          <div class="grid-4" id="relatedProducts"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-header fade-in">
+            <span class="section-tag">Recent</span>
+            <h2 class="section-title">Recently Viewed</h2>
+          </div>
+          <div class="grid-4" id="recentlyViewed"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-newsletter">
+            <a href="index.html" class="header-logo" style="margin-bottom:8px"><img src="images/hero.png" alt="ElectroStore"></a>
+            <p>Your destination for premium electronics.</p>
+          </div>
+          <div class="footer-col"><h4>Shop</h4><a href="products.html">All Products</a><a href="products.html?sort=rating">Top Rated</a></div>
+          <div class="footer-col"><h4>Support</h4><a href="#">Help Center</a><a href="#">Shipping</a><a href="#">Returns</a></div>
+          <div class="footer-col"><h4>Company</h4><a href="#">About</a><a href="#">Careers</a><a href="#">Press</a></div>
+          <div class="footer-col"><h4>Legal</h4><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Cookies</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 ElectroStore. All rights reserved.</p></div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-panel">
+      <div class="search-input-wrap">
+        <span style="font-size:1.2rem;margin-right:12px"><span class="material-icons">search</span></span>
+        <input type="text" id="searchInput" placeholder="Search products..." autocomplete="off">
+        <button style="font-size:1.2rem;padding:4px 8px" onclick="document.getElementById('searchOverlay').classList.remove('open')"><span class="material-icons">close</span></button>
+      </div>
+      <div class="search-history" id="searchHistory"></div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

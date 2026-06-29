@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ElectroStore — Premium Electronics</title>
+    <meta
+      name="description"
+      content="Shop the latest electronics at ElectroStore. Premium gadgets, devices, and tech accessories."
+    />
+    <meta property="og:title" content="ElectroStore — Premium Electronics" />
+    <meta property="og:description" content="Shop the latest electronics." />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect rx='8' width='32' height='32' fill='%235B5FC7'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-weight='bold'>E</text></svg>"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/dark-mode.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-page="home">
+    <div class="page-wrapper">
+      <header class="header" role="banner">
+        <div class="container header-inner">
+          <a href="index.html" class="header-logo"
+            ><img src="images/hero.png" alt="ElectroStore"
+          /></a>
+          <nav
+            class="header-nav"
+            role="navigation"
+            aria-label="Main navigation"
+          >
+            <a href="index.html" class="active">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="#" data-open-login>Account</a>
+          </nav>
+          <div class="header-icons">
+            <button
+              class="theme-toggle-btn"
+              id="themeToggle"
+              aria-label="Toggle theme"
+            >
+              <span class="sun"
+                ><span class="material-icons">light_mode</span></span
+              ><span class="moon"
+                ><span class="material-icons">dark_mode</span></span
+              >
+            </button>
+            <button class="icon-btn" data-search-toggle aria-label="Search">
+              <span class="material-icons">search</span>
+            </button>
+            <a href="wishlist.html" class="icon-btn" aria-label="Wishlist">
+              <span class="material-icons">favorite_border</span>
+            </a>
+            <a href="cart.html" class="icon-btn" aria-label="Cart">
+              <span class="material-icons">shopping_cart</span>
+              <span class="icon-badge cart-badge">0</span>
+            </a>
+            <button class="hamburger" aria-label="Toggle menu">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="page-main">
+        <section class="hero hero-slider" data-hero-slider>
+          <div class="hero-slides" data-hero-slides>
+            <div class="hero-slide hero-slide--active" data-hero-slide="0">
+              <img src="images/phototune.ai_1782622783.png" alt="" class="hero-slide-img" aria-hidden="true">
+            </div>
+            <div class="hero-slide" data-hero-slide="1">
+              <img src="images/phototune.ai_1782622820.png" alt="" class="hero-slide-img" aria-hidden="true">
+            </div>
+            <div class="hero-slide" data-hero-slide="2">
+              <img src="images/phototune.ai_1782622955.png" alt="" class="hero-slide-img" aria-hidden="true">
+            </div>
+          </div>
+          <button class="hero-arrow hero-arrow--prev" data-hero-prev aria-label="Previous slide">
+            <span class="material-icons">chevron_left</span>
+          </button>
+          <button class="hero-arrow hero-arrow--next" data-hero-next aria-label="Next slide">
+            <span class="material-icons">chevron_right</span>
+          </button>
+          <div class="hero-dots" role="tablist" aria-label="Slide navigation">
+            <button class="hero-dot hero-dot--active" data-hero-dot="0" aria-label="Go to slide 1"></button>
+            <button class="hero-dot" data-hero-dot="1" aria-label="Go to slide 2"></button>
+            <button class="hero-dot" data-hero-dot="2" aria-label="Go to slide 3"></button>
+          </div>
+        </section>
+
+        <section class="hero-stats">
+          <div class="container">
+            <div class="stats-grid">
+              <div class="stat-item">
+                <span class="stat-number">10,000+</span
+                ><span class="stat-label">Products</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">50,000+</span
+                ><span class="stat-label">Happy Customers</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">99.9%</span
+                ><span class="stat-label">Satisfaction Rate</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">Free</span
+                ><span class="stat-label">Shipping Over $100</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="categorySections"></section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-header fade-in">
+              <span class="section-tag">Featured</span>
+              <h2 class="section-title">Featured Products</h2>
+              <p class="section-desc">
+                Our handpicked selection of premium products just for you.
+              </p>
+            </div>
+            <div class="product-grid" id="featuredGrid"></div>
+          </div>
+        </section>
+
+        <section class="section" style="background: var(--bg-glass)">
+          <div class="container">
+            <div class="section-header fade-in">
+              <span class="section-tag">Best Sellers</span>
+              <h2 class="section-title">Most Popular Picks</h2>
+              <p class="section-desc">
+                Loved by thousands of customers worldwide.
+              </p>
+            </div>
+            <div class="product-grid" id="bestGrid"></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-header fade-in">
+              <span class="section-tag">Trending</span>
+              <h2 class="section-title">Trending Now</h2>
+              <p class="section-desc">
+                What everyone's talking about this week.
+              </p>
+            </div>
+            <div class="product-grid" id="trendingGrid"></div>
+          </div>
+        </section>
+
+        <section class="section" style="background: var(--bg-glass)">
+          <div class="container">
+            <div class="section-header fade-in">
+              <span class="section-tag">Top Rated</span>
+              <h2 class="section-title">Highest Rated</h2>
+              <p class="section-desc">
+                The best of the best, as rated by our community.
+              </p>
+            </div>
+            <div class="product-grid" id="topGrid"></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div
+              class="newsletter-card"
+              style="
+                background: var(--bg-elevated);
+                border: 1px solid var(--border);
+                border-radius: var(--radius-xl);
+                padding: 48px;
+                text-align: center;
+                max-width: 600px;
+                margin: 0 auto;
+              "
+            >
+              <h2
+                style="font-size: 1.6rem; font-weight: 800; margin-bottom: 8px"
+              >
+                Stay in the Loop
+              </h2>
+              <p style="color: var(--text-secondary); margin-bottom: 24px">
+                Get exclusive deals, new arrivals, and tech news delivered
+                weekly.
+              </p>
+              <form
+                style="
+                  display: flex;
+                  gap: 8px;
+                  max-width: 450px;
+                  margin: 0 auto;
+                "
+                id="newsletterForm"
+              >
+                <input
+                  type="email"
+                  placeholder="Enter your email"
+                  required
+                  style="flex: 1"
+                />
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+              </form>
+              <div
+                id="newsletterMsg"
+                style="font-size: 0.85rem; margin-top: 12px"
+              ></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section testimonials-section">
+          <div class="container">
+            <div class="section-header fade-in">
+              <span class="section-tag">Testimonials</span>
+              <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+            <div class="testimonials-grid">
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <span class="material-icons" style="color: #febc2e">star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  >
+                </div>
+                <p>
+                  "Amazing quality and fast shipping! The product exceeded my
+                  expectations. Will definitely shop here again."
+                </p>
+                <div class="testimonial-author">— Sarah M.</div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <span class="material-icons" style="color: #febc2e">star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  >
+                </div>
+                <p>
+                  "Best electronics store I've ever used. Great prices,
+                  excellent customer service, and fast delivery."
+                </p>
+                <div class="testimonial-author">— James R.</div>
+              </div>
+              <div class="testimonial-card">
+                <div class="testimonial-stars">
+                  <span class="material-icons" style="color: #febc2e">star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star</span
+                  ><span class="material-icons" style="color: #febc2e"
+                    >star_half</span
+                  >
+                </div>
+                <p>
+                  "Wide selection of products and easy checkout process. The
+                  product reviews helped me make the right choice."
+                </p>
+                <div class="testimonial-author">— Lisa K.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer" role="contentinfo">
+        <div class="container">
+          <div class="footer-grid">
+            <div class="footer-col footer-newsletter">
+              <a
+                href="index.html"
+                class="header-logo"
+                style="margin-bottom: 8px"
+                ><img src="images/hero.png" alt="ElectroStore"
+              /></a>
+              <p>
+                Your destination for premium electronics. Quality guaranteed,
+                satisfaction assured.
+              </p>
+              <div style="display: flex; gap: 12px; margin-top: 12px">
+                <a href="#" aria-label="Twitter" style="font-size: 1.3rem">𝕏</a>
+                <a href="#" aria-label="Instagram" style="font-size: 1.3rem"
+                  ><span class="material-icons">camera_alt</span></a
+                >
+                <a href="#" aria-label="Facebook" style="font-size: 1.3rem"
+                  ><span class="material-icons">thumb_up</span></a
+                >
+                <a href="#" aria-label="YouTube" style="font-size: 1.3rem"
+                  ><span class="material-icons">play_circle</span></a
+                >
+              </div>
+            </div>
+            <div class="footer-col">
+              <h4>Shop</h4>
+              <a href="products.html">All Products</a
+              ><a href="products.html?sort=rating">Top Rated</a
+              ><a href="products.html">Best Sellers</a
+              ><a href="products.html">New Arrivals</a>
+            </div>
+            <div class="footer-col">
+              <h4>Support</h4>
+              <a href="#">Help Center</a><a href="#">Shipping Info</a
+              ><a href="#">Returns</a><a href="#">Contact Us</a>
+            </div>
+            <div class="footer-col">
+              <h4>Company</h4>
+              <a href="#">About Us</a><a href="#">Careers</a
+              ><a href="#">Press</a><a href="#">Blog</a>
+            </div>
+            <div class="footer-col">
+              <h4>Legal</h4>
+              <a href="#">Privacy Policy</a><a href="#">Terms of Service</a
+              ><a href="#">Cookie Policy</a><a href="#">GDPR</a>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2026 ElectroStore. All rights reserved.</p>
+            <div style="display: flex; gap: 16px">
+              <span><span class="material-icons">credit_card</span> Visa</span>
+              <span
+                ><span class="material-icons">credit_card</span>
+                Mastercard</span
+              >
+              <span
+                ><span class="material-icons">credit_card</span> PayPal</span
+              >
+              <span
+                ><span class="material-icons">credit_card</span> Apple Pay</span
+              >
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-panel">
+        <div class="search-input-wrap">
+          <span style="font-size: 1.2rem; margin-right: 12px"
+            ><span class="material-icons">search</span></span
+          >
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+            autocomplete="off"
+          />
+          <button
+            style="font-size: 1.2rem; padding: 4px 8px"
+            onclick="
+              document.getElementById('searchOverlay').classList.remove('open')
+            "
+          >
+            <span class="material-icons">close</span>
+          </button>
+        </div>
+        <div class="search-history" id="searchHistory"></div>
+        <div class="search-results" id="searchResults"></div>
+      </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="800" viewBox="0 0 1920 800">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1a14"/>
+      <stop offset="50%" stop-color="#0f2d24"/>
+      <stop offset="100%" stop-color="#0a1f18"/>
+    </linearGradient>
+    <linearGradient id="glow3" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#00C9A7" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#00C9A7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00C9A7"/>
+      <stop offset="100%" stop-color="#4FE0B0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="800" fill="url(#bg3)"/>
+  <rect width="1920" height="400" fill="url(#glow3)"/>
+  <circle cx="500" cy="650" r="300" fill="#00C9A7" opacity="0.06"/>
+  <circle cx="1400" cy="200" r="250" fill="#4FE0B0" opacity="0.07"/>
+  <g opacity="0.1" fill="none" stroke="#00C9A7" stroke-width="1">
+    <path d="M0 480 Q 250 440, 450 490 T 850 470 T 1250 500 T 1650 470 T 1920 490"/>
+    <path d="M0 520 Q 300 480, 500 530 T 900 510 T 1300 540 T 1700 510 T 1920 530"/>
+  </g>
+  <g transform="translate(150, 150)" opacity="0.1">
+    <path d="M0 40 C 20 -10, 60 -10, 80 40 C 100 90, 60 120, 40 100 C 20 80, -20 90, 0 40Z" fill="none" stroke="#00C9A7" stroke-width="2"/>
+    <circle cx="40" cy="40" r="15" fill="none" stroke="#00C9A7" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(1700, 550)" opacity="0.1">
+    <line x1="0" y1="0" x2="100" y2="0" stroke="#4FE0B0" stroke-width="2"/>
+    <line x1="50" y1="-30" x2="50" y2="30" stroke="#4FE0B0" stroke-width="2"/>
+    <circle cx="50" cy="0" r="15" fill="none" stroke="#4FE0B0" stroke-width="1.5"/>
+    <circle cx="50" cy="0" r="30" fill="none" stroke="#4FE0B0" stroke-width="1"/>
+  </g>
+</svg>
